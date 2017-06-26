@@ -18,3 +18,7 @@ ansible WEB界面，自动从CMDB调用主机信息，再也不用手工维护an
 ### 功能5：
 自动发现的智能监控有木有？ agent上报信息后自动关联监控，无需任何手工配置。SNMP什么鬼？
 ![](https://github.com/guohongze/adminset/blob/master/static/dist/img/intro/7.png)
+***
+### 功能6：
+基于URL的权限管理，权限可以细化到每个页面。
+![](https://github.com/guohongze/adminset/blob/master/static/dist/img/intro/6.png)
