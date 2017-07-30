@@ -4,7 +4,7 @@
 <code>setenforce 0</code><br>
 <code>sed -i "s/SELINUX=enforcing/SELINUX=disabled/g" /etc/sysconfig/selinux</code><br>
 
-### 问题2：关闭了selinux后，Nginx还报502错误。<br>
+### 问题2：系统运行一段时间以后重启服务，Nginx报502错误。<br>
 原因：gunicorn 关闭后未能正常删除pid文件<br>
 解决方法：<br>
 <code>service adminset stop</code><br>
