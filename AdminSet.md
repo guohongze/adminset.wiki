@@ -24,4 +24,4 @@ ansible WEB界面，自动从CMDB调用主机信息，再也不用手工维护an
 ![](https://github.com/guohongze/adminset/blob/master/static/dist/img/intro/6.png)
 ### 功能7：
 Web ssh 功能上线啦，跟xshell  say byebye。
-![](https://github.com/guohongze/adminset/blob/master/static/dist/img/intro/7.png)
+![](https://github.com/guohongze/adminset/blob/master/static/dist/img/intro/8.png)
