@@ -22,3 +22,6 @@ ansible WEB界面，自动从CMDB调用主机信息，再也不用手工维护an
 ### 功能6：
 基于URL的权限管理，权限可以细化到每个页面。
 ![](https://github.com/guohongze/adminset/blob/master/static/dist/img/intro/6.png)
+### 功能7：
+Web ssh 功能上线啦，跟xshell  say byebye。
+![](https://github.com/guohongze/adminset/blob/master/static/dist/img/intro/7.png)
