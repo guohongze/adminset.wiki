@@ -18,3 +18,16 @@
 或在服务器上执行<br>
 <code>service celery restart</code>
 <code>service beat restart</code>
+
+### 问题4：第一次在客户端执行agent上报时间太长。<br>
+原因：服务器端的配置管理>密钥管理>ssh password中设置的密码与客户机密码不相同<br>
+解决方法：<br>
+可以忽略，只有第一次上报时间长，以后不会发生这样的问题<br>
+或修改客户机或服务器的密码，使其一致<br>
+
+### 问题5：ansbile、shell、部署等任务失败。<br>
+原因：ssh免密登录未成功设置<br>
+解决方法：<br>
+参写使用说明<br>
+或在服务器端执行,进行验证<br>
+<code>ssh 客户端ip</code>
