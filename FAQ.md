@@ -31,3 +31,10 @@
 参写使用说明<br>
 或在服务器端执行,进行验证<br>
 <code>ssh 客户端ip</code>
+
+
+### 问题6：自动或手动安装时安装失败。<br>
+原因：外部资源无法下载<br>
+解决方法：<br>
+请确认yum、pypi、npm等资源可用<br>
+如果node 编译时NPM包卡住，请在安装脚本中替换https://registry.npm.taobao.org 为 http://registry.cnpmjs.org<br>
