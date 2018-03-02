@@ -38,6 +38,7 @@
 解决方法：<br>
 请确认yum、pypi、npm等资源可用<br>
 如果node 编译时NPM包卡住，请在安装脚本中替换成如下代码<br>
-<code>/usr/bin/npm install -g cnpm --registry=https://registry.npm.taobao.org
+<code>
+/usr/bin/npm install -g cnpm --registry=https://registry.npm.taobao.org
 /usr/bin/cnpm install --production
 /usr/bin/cnpm install forever -g</code>
